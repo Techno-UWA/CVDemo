@@ -1,0 +1,32 @@
+# Global
+.DS_Store
+
+# Python backend
+backend/.venv/
+backend/__pycache__/
+backend/.pytest_cache/
+backend/*.db
+backend/detections.db
+backend/.mypy_cache/
+
+# UV/Python cache
+.python-version
+__pycache__/
+
+# Node/Next.js frontend
+dashboard/node_modules/
+dashboard/.next/
+dashboard/out/
+dashboard/.turbo/
+
+# Logs
+*.log
+
+# Coverage / build artifacts
+coverage/
+dist/
+build/
+
+# VSCode / editor
+.vscode/
+.idea/
